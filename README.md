@@ -18,7 +18,7 @@ An end-to-end data project designed for a mid-sized agricultural e-commerce stor
 * `/agroshop.sql`: Contains the schema, views, and triggers.
 * `/analytics`: Jupyter notebook (`analytics.ipynb`) with data visualizations, KPI extraction (e.g., Average Order Value), and ML models.
 * `/Invoices`: The dynamic Excel invoicing tool.
-* `/reports`: The comprehensive technical report (Greek).
+
 
 ## 🚀 How to Run
 1. Execute the SQL scripts in `/sql_database` to recreate the schema and procedures.
